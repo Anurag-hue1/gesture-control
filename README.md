@@ -3,7 +3,11 @@
 Control slides and the mouse with hand gestures from a webcam. Built with
 MediaPipe Hands, OpenCV and PyAutoGUI. Runs on CPU; no video is saved.
 
-![Demo](docs\demo.mp4)
+
+
+https://github.com/user-attachments/assets/01576022-955d-4eee-bf20-f7aaacf40fb5
+
+
 
 ## Gestures
 | Gesture | Action |
